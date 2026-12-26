@@ -10,8 +10,6 @@ The interface is minimal and themeable: pure white background, pure black text, 
 
 ![Nouvelle](preview/nouvelle.png)
 
-![Demandes](preview/demandes.png)
-
 ![Tableau De Bord](preview/tableaudebord.png)
 
 ## Stack
