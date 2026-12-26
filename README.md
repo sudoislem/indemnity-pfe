@@ -4,6 +4,16 @@ Indemnity, my graduation project which is a mobile-responsive full-stack web pla
 
 The interface is minimal and themeable: pure white background, pure black text, and fire orange accents by default, with a persisted dark theme toggle. It uses English, French, and Arabic with full RTL support, native scrolling with GSAP motion, and clean JavaScript and JSX.
 
+## Preview
+
+![Landing](preview/landing.png)
+
+![Nouvelle](preview/nouvelle.png)
+
+![Demandes](preview/demandes.png)
+
+![Tableau De Bord](preview/tableaudebord.png)
+
 ## Stack
 
 - Client: React 19, Vite, React Router, Mantine UI, GSAP with ScrollTrigger, MapLibre GL JS with OpenFreeMap tiles, Recharts, i18next, Firebase Web SDK, Google Sans Flex, Google Sans Code, and IBM Plex Sans Arabic.
